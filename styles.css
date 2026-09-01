@@ -81,7 +81,7 @@ img { max-width: 100%; display: block; }
 }
 
 /* ============================================
-   HEADER / NAV
+  HEADER / NAV
    ============================================ */
 .site-header {
   position: fixed;
@@ -90,8 +90,8 @@ img { max-width: 100%; display: block; }
   right: 0;
   z-index: 100;
   background: rgba(11, 15, 20, 0.7);
-  backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
   border-bottom: 1px solid transparent;
   transition: border-color 0.3s var(--ease), background 0.3s var(--ease);
 }
