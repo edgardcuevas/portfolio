@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://edgardcuevas.github.io/portfolio/sitemap.xml
