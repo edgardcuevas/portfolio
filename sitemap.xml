@@ -3,16 +3,30 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://edgardcuevas.github.io/portfolio/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://edgardcuevas.github.io/portfolio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://edgardcuevas.github.io/portfolio/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://edgardcuevas.github.io/portfolio/"/>
   </url>
   <url>
     <loc>https://edgardcuevas.github.io/portfolio/en/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://edgardcuevas.github.io/portfolio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://edgardcuevas.github.io/portfolio/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://edgardcuevas.github.io/portfolio/"/>
+  </url>
+  <url>
+    <loc>https://edgardcuevas.github.io/portfolio/proyectos/nacatamales-de-dona-antonia/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://edgardcuevas.github.io/portfolio/proyectos/nacatamales-de-dona-antonia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgardcuevas.github.io/portfolio/en/projects/nacatamales-de-dona-antonia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgardcuevas.github.io/portfolio/proyectos/nacatamales-de-dona-antonia/"/>
+  </url>
+  <url>
+    <loc>https://edgardcuevas.github.io/portfolio/en/projects/nacatamales-de-dona-antonia/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://edgardcuevas.github.io/portfolio/proyectos/nacatamales-de-dona-antonia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://edgardcuevas.github.io/portfolio/en/projects/nacatamales-de-dona-antonia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://edgardcuevas.github.io/portfolio/proyectos/nacatamales-de-dona-antonia/"/>
   </url>
 </urlset>

@@ -8,8 +8,10 @@ The site is a static, bilingual (Spanish/English) portfolio built with vanilla H
 
 - Spanish: `/portfolio/` (`index.html`)
 - English: `/portfolio/en/` (`en/index.html`)
+- Case study, Spanish: `/portfolio/proyectos/nacatamales-de-dona-antonia/` (`proyectos/nacatamales-de-dona-antonia/index.html`)
+- Case study, English: `/portfolio/en/projects/nacatamales-de-dona-antonia/` (`en/projects/nacatamales-de-dona-antonia/index.html`)
 
-Both pages share `styles.css`, `script.js`, and the assets in `img/`.
+All pages share `styles.css`, `script.js`, and the assets in `img/`. The case study pages also use `case-study.js` for reading progress and the screenshot lightbox.
 
 ## Local preview
 
@@ -23,6 +25,8 @@ Then open:
 
 - Spanish: <http://localhost:8000/>
 - English: <http://localhost:8000/en/>
+- Case study, Spanish: <http://localhost:8000/proyectos/nacatamales-de-dona-antonia/>
+- Case study, English: <http://localhost:8000/en/projects/nacatamales-de-dona-antonia/>
 
 Do not open the HTML files directly with `file://` if you want to test the language routes exactly as they work on GitHub Pages.
 
@@ -30,12 +34,19 @@ Do not open the HTML files directly with `file://` if you want to test the langu
 
 ```text
 .
-├── index.html            # Spanish page
+├── index.html            # Spanish home page
 ├── en/
-│   └── index.html        # English page
+│   ├── index.html        # English home page
+│   └── projects/
+│       └── nacatamales-de-dona-antonia/
+│           └── index.html   # English case study
+├── proyectos/
+│   └── nacatamales-de-dona-antonia/
+│       └── index.html       # Spanish case study
 ├── styles.css            # Shared styles
 ├── script.js             # Shared behavior
-├── img/                  # Project covers, WebP variants, favicons
+├── case-study.js         # Reading progress and lightbox
+├── img/                  # Project covers, case study assets, favicons
 ├── favicon.ico
 ├── robots.txt
 └── sitemap.xml
@@ -44,5 +55,7 @@ Do not open the HTML files directly with `file://` if you want to test the langu
 ## Notes
 
 - No build step and no runtime dependencies.
-- Project data is intentionally limited to the three existing projects: ServerHub, ACTIVATE, and El Buen Sabor.
+- The home page project grid lists four projects: ServerHub, Nacatamales de Doña Antonia, ACTIVATE, and El Buen Sabor. The two featured entries (ServerHub and Nacatamales) span the full grid width.
+- The Nacatamales de Doña Antonia entry links to its bilingual case study, the live site, and the public repository (`github.com/edgardcuevas/nacatamales-dona-antonia`). Both case study routes are included in `sitemap.xml`.
 - The language selector uses relative links so the same deployment works at `/portfolio/` and `/portfolio/en/`.
+- Case study screenshots have optimized WebP variants in `img/projects/nacatamales/`; the original PNGs are kept in `img/projects/nacatamales/originales/`.

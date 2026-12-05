@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nacatamales de Doña Antonia | Caso de estudio · Edgard Cuevas</title>
+  <meta name="description" content="Caso de estudio de Nacatamales de Doña Antonia: sitio público, panel administrativo, asistente con IA, API REST y operación en producción.">
+  <meta name="author" content="Edgard Cuevas">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0B0F14">
+
+  <link rel="canonical" href="https://edgardcuevas.github.io/portfolio/proyectos/nacatamales-de-dona-antonia/">
+  <link rel="alternate" hreflang="es" href="https://edgardcuevas.github.io/portfolio/proyectos/nacatamales-de-dona-antonia/">
+  <link rel="alternate" hreflang="en" href="https://edgardcuevas.github.io/portfolio/en/projects/nacatamales-de-dona-antonia/">
+  <link rel="alternate" hreflang="x-default" href="https://edgardcuevas.github.io/portfolio/proyectos/nacatamales-de-dona-antonia/">
+
+  <link rel="icon" href="../../favicon.ico" sizes="any">
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../../img/apple-touch-icon.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Edgard Cuevas">
+  <meta property="og:title" content="Nacatamales de Doña Antonia | Caso de estudio">
+  <meta property="og:description" content="Sitio público, panel administrativo, asistente con IA e infraestructura en producción para un negocio gastronómico nicaragüense.">
+  <meta property="og:url" content="https://edgardcuevas.github.io/portfolio/proyectos/nacatamales-de-dona-antonia/">
+  <meta property="og:image" content="https://edgardcuevas.github.io/portfolio/img/projects/nacatamales/nacatamales-og.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Portada del sitio público de Nacatamales de Doña Antonia">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nacatamales de Doña Antonia | Caso de estudio">
+  <meta name="twitter:description" content="Sitio público, panel administrativo, asistente con IA e infraestructura en producción para un negocio gastronómico nicaragüense.">
+  <meta name="twitter:image" content="https://edgardcuevas.github.io/portfolio/img/projects/nacatamales/nacatamales-og.png">
+  <meta name="twitter:image:alt" content="Tarjeta del caso de estudio con la portada del sitio de Nacatamales de Doña Antonia">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+
+  <noscript>
+    <style>
+      @media (max-width: 960px) {
+        .site-header { position: static; }
+        .nav { height: auto; padding-top: 16px; padding-bottom: 16px; flex-wrap: wrap; }
+        .nav-toggle { display: none; }
+        .nav-panel { position: static; max-height: none; visibility: visible; opacity: 1; transform: none; pointer-events: auto; padding: 12px 0 0; background: transparent; border: 0; backdrop-filter: none; }
+        .nav-links { flex-direction: row; flex-wrap: wrap; }
+        .nav-links li { border-top: 0; }
+        .nav-link { padding: 8px 10px; }
+        .lang-switch { margin-top: 8px; }
+      }
+    </style>
+  </noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Nacatamales de Doña Antonia",
+    "headline": "Nacatamales de Doña Antonia — Caso de estudio",
+    "description": "Plataforma web para un negocio gastronómico nicaragüense: sitio público, panel administrativo, asistente con IA, API REST, MySQL e infraestructura en producción.",
+    "url": "https://edgardcuevas.github.io/portfolio/proyectos/nacatamales-de-dona-antonia/",
+    "image": "https://edgardcuevas.github.io/portfolio/img/projects/nacatamales/nacatamales-og.png",
+    "inLanguage": "es",
+    "author": {
+      "@type": "Person",
+      "name": "Edgard Cuevas",
+      "url": "https://edgardcuevas.github.io/portfolio/"
+    },
+    "about": [
+      "Desarrollo web full-stack",
+      "Panel administrativo",
+      "Asistente con inteligencia artificial",
+      "Infraestructura Linux"
+    ]
+  }
+  </script>
+</head>
+<body class="study-page">
+
+  <div class="study-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav">
+      <a class="brand" href="../../" aria-label="Edgard Cuevas, volver al inicio del portafolio">
+        <span class="brand__mark" aria-hidden="true">EC</span>
+        <span class="brand__text">
+          <span class="brand__name">Edgard Cuevas</span>
+          <span class="brand__role">Desarrollador de Software</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú de navegación">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <div class="nav-panel" id="navMenu">
+        <nav aria-label="Navegación del caso de estudio">
+          <ul class="nav-links">
+            <li><a class="nav-link is-active" href="#inicio" aria-current="page">Inicio</a></li>
+            <li><a class="nav-link" href="#resumen">Resumen</a></li>
+            <li><a class="nav-link" href="#producto">Producto</a></li>
+            <li><a class="nav-link" href="#asistente">Asistente IA</a></li>
+            <li><a class="nav-link" href="#arquitectura">Arquitectura</a></li>
+            <li><a class="nav-link" href="#seguridad">Seguridad</a></li>
+          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Selector de idioma">
+          <a class="lang-switch__link is-active" href="./" lang="es" hreflang="es" aria-current="page">ES</a>
+          <a class="lang-switch__link" href="../../en/projects/nacatamales-de-dona-antonia/" lang="en" hreflang="en">EN</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="study-hero" id="inicio" aria-labelledby="study-title">
+      <div class="container">
+        <nav class="study-breadcrumb" aria-label="Migas de pan">
+          <a href="../../">Portafolio</a>
+          <span aria-hidden="true">/</span>
+          <span>Nacatamales de Doña Antonia</span>
+        </nav>
+
+        <div class="study-hero__grid">
+          <div class="study-hero__content">
+            <p class="study-hero__eyebrow">Caso de estudio · Plataforma web</p>
+            <h1 class="study-hero__title" id="study-title">Nacatamales de <span class="text-gradient">Doña Antonia</span></h1>
+            <p class="study-hero__lead">
+              Un negocio gastronómico nicaragüense con una plataforma completa: sitio público para mostrar
+              el menú, panel administrativo para operar el contenido y un asistente con IA que propone
+              cambios antes de ejecutarlos.
+            </p>
+
+            <div class="study-pills">
+              <span class="study-pill study-pill--live">En producción</span>
+              <span class="study-pill">Proyecto independiente</span>
+              <span class="study-pill">Casi 3 meses de desarrollo</span>
+              <span class="study-pill study-pill--cyan">Full-stack</span>
+            </div>
+
+            <div class="study-hero__actions">
+              <a class="btn btn--primary" href="https://nacatamalesdonaantonia.com/" target="_blank" rel="noopener noreferrer">
+                Visitar el sitio
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <a class="btn btn--ghost" href="https://github.com/edgardcuevas/nacatamales-dona-antonia" target="_blank" rel="noopener noreferrer">
+                Ver repositorio
+              </a>
+              <a class="btn btn--ghost" href="../../">Volver al portafolio</a>
+            </div>
+
+            <dl class="study-meta">
+              <div class="study-meta__item">
+                <dt class="study-meta__label">Rol</dt>
+                <dd class="study-meta__value">Diseño y desarrollo full-stack</dd>
+              </div>
+              <div class="study-meta__item">
+                <dt class="study-meta__label">Alcance</dt>
+                <dd class="study-meta__value">Producto, backend, datos, IA e infraestructura</dd>
+              </div>
+              <div class="study-meta__item">
+                <dt class="study-meta__label">Roles del sistema</dt>
+                <dd class="study-meta__value">ADMIN · EDITOR</dd>
+              </div>
+              <div class="study-meta__item">
+                <dt class="study-meta__label">Stack principal</dt>
+                <dd class="study-meta__value">React · Node.js · MySQL</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="study-hero__visual">
+            <div class="study-browser">
+              <div class="study-browser__bar">
+                <span class="study-browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="study-browser__url">nacatamalesdonaantonia.com</span>
+                <span class="study-browser__badge">En vivo</span>
+              </div>
+              <div class="study-browser__body">
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/home-hero-900.webp 900w, ../../img/projects/nacatamales/home-hero.webp 1600w" sizes="(max-width: 980px) 100vw, 620px">
+                  <img src="../../img/projects/nacatamales/home-hero.webp" alt="Portada del sitio público de Nacatamales de Doña Antonia con el menú destacado y los accesos a WhatsApp" width="1600" height="775" fetchpriority="high" decoding="async">
+                </picture>
+              </div>
+            </div>
+
+            <div class="study-browser study-browser--float">
+              <div class="study-browser__bar">
+                <span class="study-browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="study-browser__url">admin · nacatamalesdonaantonia.com</span>
+              </div>
+              <div class="study-browser__body">
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/admin-dashboard-900.webp 900w, ../../img/projects/nacatamales/admin-dashboard.webp 1600w" sizes="(max-width: 980px) 70vw, 340px">
+                  <img src="../../img/projects/nacatamales/admin-dashboard.webp" alt="Panel administrativo con los módulos de contenido, configuración y usuarios" width="1600" height="757" loading="eager" decoding="async">
+                </picture>
+              </div>
+            </div>
+
+            <p class="study-hero__caption">Capturas reales del proyecto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section" id="resumen" aria-labelledby="resumen-title">
+      <div class="container">
+        <header class="study-head reveal">
+          <p class="study-eyebrow"><span class="study-eyebrow__index">01</span> Resumen</p>
+          <h2 class="study-title" id="resumen-title">Una plataforma, dos experiencias y una operación real.</h2>
+          <p class="study-lead">
+            Nacatamales de Doña Antonia reúne lo que el negocio necesita para mostrarse y para operar:
+            una cara pública cuidada y un panel protegido desde el que se administra el contenido. El
+            asistente con IA se integra en ese panel para reducir la distancia entre una intención y una
+            acción segura.
+          </p>
+        </header>
+
+        <div class="study-cards">
+          <article class="study-card reveal">
+            <span class="study-card__index">01</span>
+            <h3 class="study-card__title">Sitio público</h3>
+            <p class="study-card__text">
+              Menú por categorías, sección Día a día, historia del negocio, contacto y accesos directos
+              a WhatsApp. El contenido se actualiza desde el panel.
+            </p>
+          </article>
+
+          <article class="study-card reveal">
+            <span class="study-card__index">02</span>
+            <h3 class="study-card__title">Panel administrativo</h3>
+            <p class="study-card__text">
+              Categorías, productos, anuncios, galería, videos de YouTube, configuración, usuarios y
+              permisos. Dos roles con autorización en el servidor.
+            </p>
+          </article>
+
+          <article class="study-card reveal">
+            <span class="study-card__index">03</span>
+            <h3 class="study-card__title">Asistente con IA</h3>
+            <p class="study-card__text">
+              Consulta información y prepara modificaciones en lenguaje natural. Cada cambio se presenta
+              como propuesta y requiere confirmación humana.
+            </p>
+          </article>
+        </div>
+
+        <div class="study-note reveal" style="margin-top: 24px;">
+          <strong>Una sola base.</strong> El sitio público, el panel y el asistente comparten la misma API
+          y la misma base de datos. El contenido no se duplica ni se edita en dos lugares distintos.
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section study-section--alt" id="problema" aria-labelledby="problema-title">
+      <div class="container">
+        <header class="study-head reveal">
+          <p class="study-eyebrow"><span class="study-eyebrow__index">02</span> Problema y solución</p>
+          <h2 class="study-title" id="problema-title">El menú cambia. El contenido también.</h2>
+          <p class="study-lead">
+            Un negocio gastronómico no vive de una página estática. Los platos, los precios, la
+            disponibilidad, los horarios, los anuncios y las fotografías cambian con frecuencia.
+            Actualizar cada cambio por código vuelve lento al negocio y aleja la web de la operación real.
+          </p>
+        </header>
+
+        <div class="study-cards study-cards--2">
+          <article class="study-card reveal">
+            <span class="study-card__index">El problema</span>
+            <h3 class="study-card__title">Contenido vivo, herramientas rígidas.</h3>
+            <p class="study-card__text">
+              El equipo necesitaba publicar novedades, mostrar qué hay disponible y mantener al día la
+              información del local sin depender de un desarrollador para cada ajuste. Además, el
+              contenido visual —fotos y videos— es parte central de la experiencia del negocio.
+            </p>
+          </article>
+
+          <article class="study-card reveal">
+            <span class="study-card__index">La solución</span>
+            <h3 class="study-card__title">Una plataforma administrable.</h3>
+            <p class="study-card__text">
+              El sitio público consume el contenido que el equipo gestiona desde un panel protegido.
+              El asistente con IA simplifica consultas y prepara cambios, pero el servidor mantiene la
+              última palabra y el usuario confirma antes de ejecutar.
+            </p>
+          </article>
+        </div>
+
+        <div class="study-pills" style="margin-top: 24px;">
+          <span class="study-pill study-pill--cyan">Contenido administrable</span>
+          <span class="study-pill study-pill--cyan">Permisos en el servidor</span>
+          <span class="study-pill study-pill--cyan">Confirmación humana</span>
+        </div>
+
+        <blockquote class="study-quote reveal">
+          «El reto era construir una herramienta que el negocio pudiera operar, no solo una web que se viera bien.»
+          <cite>Decisión de producto del proyecto</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="study-section" id="producto" aria-labelledby="producto-title">
+      <div class="container">
+        <header class="study-head reveal">
+          <p class="study-eyebrow"><span class="study-eyebrow__index">03</span> Sitio público</p>
+          <h2 class="study-title" id="producto-title">La carta digital, sin fricción.</h2>
+          <p class="study-lead">
+            El sitio presenta el menú y la historia del negocio con una experiencia cálida y visual.
+            El visitante puede recorrer categorías, consultar productos y contactar directamente por
+            WhatsApp.
+          </p>
+        </header>
+
+        <figure class="shot shot--browser reveal">
+          <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/home-menu.webp" data-lightbox-title="Portada y menú destacado" data-lightbox-alt="Portada del sitio público con la sección Lo que se cocina hoy y dos productos destacados" data-lightbox-caption="La portada reúne el menú destacado, la historia del negocio y los accesos principales.">
+            <span class="shot__frame">
+              <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">nacatamalesdonaantonia.com</span></span>
+              <picture>
+                <source type="image/webp" srcset="../../img/projects/nacatamales/home-menu-900.webp 900w, ../../img/projects/nacatamales/home-menu.webp 1600w" sizes="(max-width: 900px) 100vw, 1112px">
+                <img src="../../img/projects/nacatamales/home-menu.webp" alt="Portada del sitio público con la sección Lo que se cocina hoy y dos productos destacados" width="1600" height="775" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+          <figcaption class="shot__caption"><strong>Portada y menú destacado.</strong> La sección “Lo que se cocina hoy” presenta productos con imagen, descripción y precio.</figcaption>
+        </figure>
+
+        <div class="shot-grid shot-grid--2 reveal" style="margin-top: 22px;">
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/menu-categories.webp" data-lightbox-title="Menú por categorías" data-lightbox-alt="Página de menú con categorías y una imagen destacada de nacatamales" data-lightbox-caption="El menú organiza los productos por categorías para que el visitante encuentre rápido lo que busca.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">nacatamalesdonaantonia.com/menu</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/menu-categories-900.webp 900w, ../../img/projects/nacatamales/menu-categories.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/menu-categories.webp" alt="Página de menú con categorías y una imagen destacada de nacatamales" width="1600" height="775" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Categorías del menú.</strong> Una entrada clara a cada sección del catálogo.</figcaption>
+          </figure>
+
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/menu-products.webp" data-lightbox-title="Productos del menú" data-lightbox-alt="Productos del menú con fotografía, descripción, precio y botón de WhatsApp" data-lightbox-caption="Cada producto reúne imagen, descripción, precio y un acceso directo a WhatsApp.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">nacatamalesdonaantonia.com/menu</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/menu-products-900.webp 900w, ../../img/projects/nacatamales/menu-products.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/menu-products.webp" alt="Productos del menú con fotografía, descripción, precio y botón de WhatsApp" width="1600" height="770" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Productos.</strong> Disponibilidad, precio y contacto en una sola tarjeta.</figcaption>
+          </figure>
+        </div>
+
+        <div class="study-split" style="margin-top: 34px;">
+          <div class="study-prose reveal">
+            <h3 class="study-card__title">Información útil, sin ruido.</h3>
+            <p>
+              El sitio público está pensado para resolver preguntas concretas: qué se prepara, cuánto
+              cuesta, qué hay disponible, dónde está el local y cómo contactar. La navegación mantiene
+              esas respuestas a pocos clics y el contenido se actualiza desde el panel.
+            </p>
+            <ul class="study-list" style="margin-top: 18px;">
+              <li>Menú organizado por categorías, con descripciones, precios, imágenes y disponibilidad.</li>
+              <li>Sección Día a día con fotografías y videos del local.</li>
+              <li>Páginas de Nosotros y Contacto con horarios, ubicación y mapa.</li>
+              <li>Accesos a WhatsApp y redes sociales.</li>
+              <li>Avisos y promociones administrables.</li>
+            </ul>
+          </div>
+
+          <aside class="study-aside reveal">
+            <h3 class="study-aside__title">Alcance del sitio público</h3>
+            <p class="study-note study-note--warm">
+              <strong>No es una tienda en línea.</strong> El visitante consulta el menú y contacta al
+              negocio por WhatsApp. No hay carrito, pagos en línea ni gestión de pedidos.
+            </p>
+            <p style="margin-top: 16px; color: var(--text-muted); font-size: 0.86rem; line-height: 1.65;">
+              El objetivo es mostrar el negocio y facilitar el contacto, no reemplazar la conversación
+              directa con el cliente.
+            </p>
+          </aside>
+        </div>
+
+        <div class="shot-grid shot-grid--2 reveal" style="margin-top: 34px;">
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/day-to-day.webp" data-lightbox-title="Día a día" data-lightbox-alt="Sección Día a día con un video del local y fotografías de nacatamales" data-lightbox-caption="Fotografías y videos reales del local, organizados desde el panel.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">nacatamalesdonaantonia.com/dia-a-dia</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/day-to-day-900.webp 900w, ../../img/projects/nacatamales/day-to-day.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/day-to-day.webp" alt="Sección Día a día con un video del local y fotografías de nacatamales" width="1600" height="778" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Día a día.</strong> Un vistazo al trabajo real detrás de cada nacatamal.</figcaption>
+          </figure>
+
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/about-values.webp" data-lightbox-title="Nosotros" data-lightbox-alt="Página Nosotros con la historia del negocio y los valores de ingredientes frescos, receta de familia y atención directa" data-lightbox-caption="La historia y los valores del negocio forman parte de la experiencia pública.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">nacatamalesdonaantonia.com/nosotros</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/about-values-900.webp 900w, ../../img/projects/nacatamales/about-values.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/about-values.webp" alt="Página Nosotros con la historia del negocio y los valores de ingredientes frescos, receta de familia y atención directa" width="1600" height="774" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Nosotros.</strong> La historia familiar y los valores del negocio.</figcaption>
+          </figure>
+        </div>
+
+        <div class="shot-grid shot-grid--2 reveal" style="margin-top: 22px;">
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/contact.webp" data-lightbox-title="Contacto y ubicación" data-lightbox-alt="Página de contacto con WhatsApp, horario, ubicación y mapa del local" data-lightbox-caption="WhatsApp, horarios, ubicación y mapa conviven en una sola página.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">nacatamalesdonaantonia.com/contacto</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/contact-900.webp 900w, ../../img/projects/nacatamales/contact.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/contact.webp" alt="Página de contacto con WhatsApp, horario, ubicación y mapa del local" width="1600" height="782" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Contacto.</strong> Los canales del negocio y la ubicación, sin pasos innecesarios.</figcaption>
+          </figure>
+
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/contact-map.webp" data-lightbox-title="Mapa del local" data-lightbox-alt="Mapa con la ubicación del local en El Viejo, Chinandega" data-lightbox-caption="La ubicación se muestra en un mapa para orientar a quien visita el local.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">nacatamalesdonaantonia.com/contacto</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/contact-map-900.webp 900w, ../../img/projects/nacatamales/contact-map.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/contact-map.webp" alt="Mapa con la ubicación del local en El Viejo, Chinandega" width="1600" height="768" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Ubicación.</strong> El mapa acompaña la información de contacto.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section study-section--alt" id="panel" aria-labelledby="panel-title">
+      <div class="container">
+        <header class="study-head reveal">
+          <p class="study-eyebrow"><span class="study-eyebrow__index">04</span> Panel administrativo</p>
+          <h2 class="study-title" id="panel-title">El contenido no se edita en el código.</h2>
+          <p class="study-lead">
+            Un panel protegido reúne los módulos que el negocio necesita para mantener el sitio vivo.
+            La autorización se resuelve en el backend y los roles definen qué puede hacer cada usuario.
+          </p>
+        </header>
+
+        <figure class="shot shot--browser reveal">
+          <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-dashboard.webp" data-lightbox-title="Panel de administración" data-lightbox-alt="Panel de administración con nueve tarjetas de módulos" data-lightbox-caption="El panel reúne categorías, productos, anuncios, galería, configuración, usuarios y cuenta personal.">
+            <span class="shot__frame">
+              <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · nacatamalesdonaantonia.com</span></span>
+              <picture>
+                <source type="image/webp" srcset="../../img/projects/nacatamales/admin-dashboard-900.webp 900w, ../../img/projects/nacatamales/admin-dashboard.webp 1600w" sizes="(max-width: 900px) 100vw, 1112px">
+                <img src="../../img/projects/nacatamales/admin-dashboard.webp" alt="Panel de administración con nueve tarjetas de módulos" width="1600" height="757" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+          <figcaption class="shot__caption"><strong>Vista general.</strong> Un punto de entrada para cada área de trabajo del negocio.</figcaption>
+        </figure>
+
+        <div class="study-cards study-cards--3 reveal" style="margin-top: 26px;">
+          <article class="study-card">
+            <span class="study-card__index">Contenido</span>
+            <h3 class="study-card__title">Categorías y productos</h3>
+            <p class="study-card__text">Organización del menú, precios, descripciones, imágenes, orden y disponibilidad.</p>
+          </article>
+          <article class="study-card">
+            <span class="study-card__index">Comunicación</span>
+            <h3 class="study-card__title">Anuncios, fotos y videos</h3>
+            <p class="study-card__text">Avisos con vigencia, galería multimedia y videos de YouTube integrados en el sitio.</p>
+          </article>
+          <article class="study-card">
+            <span class="study-card__index">Operación</span>
+            <h3 class="study-card__title">Configuración y personas</h3>
+            <p class="study-card__text">Datos del negocio, horarios, redes, usuarios, permisos, cuenta y notificaciones.</p>
+          </article>
+        </div>
+
+        <div class="shot-grid shot-grid--2 reveal" style="margin-top: 34px;">
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-category-form.webp" data-lightbox-title="Formulario de categoría" data-lightbox-alt="Formulario de categoría con el selector de imágenes de la galería abierto" data-lightbox-caption="Las categorías se crean y editan desde el panel, con imagen y orden.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · categorías</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/admin-category-form-900.webp 900w, ../../img/projects/nacatamales/admin-category-form.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/admin-category-form.webp" alt="Formulario de categoría con el selector de imágenes de la galería abierto" width="1600" height="772" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Categorías.</strong> Imagen, orden y descripción desde el mismo formulario.</figcaption>
+          </figure>
+
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-product-form.webp" data-lightbox-title="Formulario de producto" data-lightbox-alt="Formulario para crear un producto con nombre, categoría, precio, descripción, orden e imagen" data-lightbox-caption="El formulario de producto reúne los datos necesarios para publicarlo en el menú.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · productos</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/admin-product-form-900.webp 900w, ../../img/projects/nacatamales/admin-product-form.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/admin-product-form.webp" alt="Formulario para crear un producto con nombre, categoría, precio, descripción, orden e imagen" width="1600" height="768" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Productos.</strong> Categoría, precio, descripción, orden y disponibilidad inicial.</figcaption>
+          </figure>
+        </div>
+
+        <figure class="shot reveal" style="margin-top: 22px;">
+          <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-product-status.webp" data-lightbox-title="Visibilidad y disponibilidad" data-lightbox-alt="Listado de productos con etiquetas Visible y Disponible y acciones de edición" data-lightbox-caption="Cada producto muestra su estado de visibilidad y disponibilidad, con acciones para editarlo, ocultarlo o marcarlo como agotado.">
+            <span class="shot__frame">
+              <picture>
+                <source type="image/webp" srcset="../../img/projects/nacatamales/admin-product-status-900.webp 900w, ../../img/projects/nacatamales/admin-product-status.webp 1600w" sizes="(max-width: 900px) 100vw, 1112px">
+                <img src="../../img/projects/nacatamales/admin-product-status.webp" alt="Listado de productos con etiquetas Visible y Disponible y acciones de edición" width="1600" height="359" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+          <figcaption class="shot__caption"><strong>Visible / Oculto y Disponible / Agotado.</strong> El estado se gestiona desde el panel y se refleja en el sitio público.</figcaption>
+        </figure>
+
+        <div class="shot-grid shot-grid--2 reveal" style="margin-top: 22px;">
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-gallery.webp" data-lightbox-title="Galería de fotos" data-lightbox-alt="Galería de fotos con etiquetas de uso y acciones para eliminar imágenes" data-lightbox-caption="La galería muestra dónde se usa cada imagen y permite borrar las que no se necesitan.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · galería</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/admin-gallery-900.webp 900w, ../../img/projects/nacatamales/admin-gallery.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/admin-gallery.webp" alt="Galería de fotos con etiquetas de uso y acciones para eliminar imágenes" width="1600" height="772" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Galería.</strong> Reutilización de imágenes y control de dependencias antes de borrar.</figcaption>
+          </figure>
+
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-announcement-form.webp" data-lightbox-title="Formulario de anuncio" data-lightbox-alt="Formulario de anuncio con título, mensaje, tipo, vigencia, imagen y publicación" data-lightbox-caption="Los anuncios pueden programarse con fecha de inicio y fin, y publicarse de inmediato.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · anuncios</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/admin-announcement-form-900.webp 900w, ../../img/projects/nacatamales/admin-announcement-form.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/admin-announcement-form.webp" alt="Formulario de anuncio con título, mensaje, tipo, vigencia, imagen y publicación" width="1600" height="769" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Anuncios.</strong> Tipo, vigencia, imagen y publicación en un solo flujo.</figcaption>
+          </figure>
+        </div>
+
+        <figure class="shot reveal" style="margin-top: 22px;">
+          <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-announcement-preview.webp" data-lightbox-title="Vista previa del anuncio" data-lightbox-alt="Vista previa de cómo se verá el anuncio en el sitio, con la etiqueta Aviso, el título y el mensaje" data-lightbox-caption="La vista previa muestra cómo se verá el anuncio en el sitio antes de crearlo.">
+            <span class="shot__frame">
+              <picture>
+                <source type="image/webp" srcset="../../img/projects/nacatamales/admin-announcement-preview-900.webp 900w, ../../img/projects/nacatamales/admin-announcement-preview.webp 1418w" sizes="(max-width: 900px) 100vw, 1112px">
+                <img src="../../img/projects/nacatamales/admin-announcement-preview.webp" alt="Vista previa de cómo se verá el anuncio en el sitio, con la etiqueta Aviso, el título y el mensaje" width="1418" height="230" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+          <figcaption class="shot__caption"><strong>Vista previa.</strong> El anuncio se revisa antes de publicarse.</figcaption>
+        </figure>
+
+        <div class="shot-grid shot-grid--2 reveal" style="margin-top: 22px;">
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-video-upload.webp" data-lightbox-title="Subida de video a YouTube" data-lightbox-alt="Formulario de subida de video con archivo, miniatura, barra de progreso y estado" data-lightbox-caption="La subida a YouTube muestra progreso y estados para que el usuario sepa qué está ocurriendo.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · día a día · video</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/admin-video-upload-900.webp 900w, ../../img/projects/nacatamales/admin-video-upload.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/admin-video-upload.webp" alt="Formulario de subida de video con archivo, miniatura, barra de progreso y estado" width="1600" height="771" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>YouTube.</strong> Archivo, miniatura, título y estado de publicación.</figcaption>
+          </figure>
+
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-video-delete.webp" data-lightbox-title="Confirmación de eliminación" data-lightbox-alt="Ventana de confirmación para eliminar un video de YouTube con advertencia de acción irreversible" data-lightbox-caption="Las acciones destructivas se confirman de forma explícita y advierten cuando son irreversibles.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · día a día · eliminar video</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/admin-video-delete-900.webp 900w, ../../img/projects/nacatamales/admin-video-delete.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/admin-video-delete.webp" alt="Ventana de confirmación para eliminar un video de YouTube con advertencia de acción irreversible" width="1600" height="768" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Acciones destructivas.</strong> Confirmación clara antes de borrar contenido de YouTube.</figcaption>
+          </figure>
+        </div>
+
+        <div class="shot-grid shot-grid--3 reveal" style="margin-top: 22px;">
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-settings-business.webp" data-lightbox-title="Datos del negocio" data-lightbox-alt="Configuración del nombre, lema e historia del negocio" data-lightbox-caption="Datos generales del negocio editables desde el panel.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · configuración</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/admin-settings-business-900.webp 900w, ../../img/projects/nacatamales/admin-settings-business.webp 1465w" sizes="(max-width: 760px) 100vw, 360px">
+                  <img src="../../img/projects/nacatamales/admin-settings-business.webp" alt="Configuración del nombre, lema e historia del negocio" width="1465" height="571" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Datos del negocio.</strong> Nombre, lema e historia.</figcaption>
+          </figure>
+
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-settings-hours.webp" data-lightbox-title="Horarios" data-lightbox-alt="Configuración de horarios y colores con vista previa" data-lightbox-caption="Los horarios se editan con una vista previa de cómo se verán en el sitio.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · configuración</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/admin-settings-hours-900.webp 900w, ../../img/projects/nacatamales/admin-settings-hours.webp 1311w" sizes="(max-width: 760px) 100vw, 360px">
+                  <img src="../../img/projects/nacatamales/admin-settings-hours.webp" alt="Configuración de horarios y colores con vista previa" width="1311" height="637" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Horarios.</strong> Texto, color y vista previa.</figcaption>
+          </figure>
+
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-settings-social.webp" data-lightbox-title="Contacto y redes" data-lightbox-alt="Configuración de WhatsApp, Facebook e Instagram" data-lightbox-caption="Los canales de contacto y las redes sociales se actualizan desde la configuración.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · configuración</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/admin-settings-social-900.webp 900w, ../../img/projects/nacatamales/admin-settings-social.webp 1465w" sizes="(max-width: 760px) 100vw, 360px">
+                  <img src="../../img/projects/nacatamales/admin-settings-social.webp" alt="Configuración de WhatsApp, Facebook e Instagram" width="1465" height="461" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Redes.</strong> WhatsApp, Facebook e Instagram.</figcaption>
+          </figure>
+        </div>
+
+        <div class="study-cards study-cards--2 reveal" style="margin-top: 34px;">
+          <article class="study-card">
+            <span class="study-card__index">Rol ADMIN</span>
+            <h3 class="study-card__title">Gestión administrativa.</h3>
+            <p class="study-card__text">
+              Acceso a la administración del contenido y a las áreas de configuración y usuarios del
+              panel. Los permisos se comprueban en el servidor en cada operación.
+            </p>
+          </article>
+          <article class="study-card">
+            <span class="study-card__index">Rol EDITOR</span>
+            <h3 class="study-card__title">Gestión editorial.</h3>
+            <p class="study-card__text">
+              Trabajo sobre el contenido del sitio según los permisos asignados. La interfaz no es la
+              que decide: la API valida el rol antes de ejecutar cualquier cambio.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section" id="asistente" aria-labelledby="asistente-title">
+      <div class="container">
+        <header class="study-head reveal">
+          <p class="study-eyebrow"><span class="study-eyebrow__index">05</span> Asistente administrativo con IA</p>
+          <h2 class="study-title" id="asistente-title">Hablar con el sistema, sin perder el control.</h2>
+          <p class="study-lead">
+            El asistente no es un chatbot decorativo: es una capa de herramientas integrada al panel.
+            Puede consultar información y preparar modificaciones, pero no escribe en la base de datos
+            por su cuenta.
+          </p>
+        </header>
+
+        <div class="ai-highlight reveal">
+          <h3 class="ai-highlight__title">Una intención en lenguaje natural. Una propuesta revisable.</h3>
+          <p class="ai-highlight__text">
+            El usuario pide algo como cambiar el nombre de una categoría o consultar la configuración
+            actual. El asistente usa herramientas específicas para leer datos o preparar una acción.
+            Si hay un cambio, lo devuelve como propuesta con un resumen de valores anteriores y nuevos.
+          </p>
+
+          <div class="ai-flow">
+            <article class="ai-step">
+              <span class="ai-step__num">01</span>
+              <h4 class="ai-step__title">Consulta o solicitud</h4>
+              <p class="ai-step__text">El usuario escribe qué necesita en lenguaje natural.</p>
+            </article>
+            <article class="ai-step">
+              <span class="ai-step__num">02</span>
+              <h4 class="ai-step__title">Herramientas</h4>
+              <p class="ai-step__text">El asistente consulta información o prepara una acción concreta.</p>
+            </article>
+            <article class="ai-step">
+              <span class="ai-step__num">03</span>
+              <h4 class="ai-step__title">Propuesta</h4>
+              <p class="ai-step__text">Los cambios se presentan como una propuesta, no como una escritura directa.</p>
+            </article>
+            <article class="ai-step">
+              <span class="ai-step__num">04</span>
+              <h4 class="ai-step__title">Resumen del cambio</h4>
+              <p class="ai-step__text">La tarjeta muestra el objetivo, el valor anterior y el nuevo.</p>
+            </article>
+            <article class="ai-step">
+              <span class="ai-step__num">05</span>
+              <h4 class="ai-step__title">Confirmación humana</h4>
+              <p class="ai-step__text">La persona decide de forma explícita si quiere aplicar el cambio.</p>
+            </article>
+            <article class="ai-step">
+              <span class="ai-step__num">06</span>
+              <h4 class="ai-step__title">Validación y ejecución</h4>
+              <p class="ai-step__text">El servidor comprueba permisos y ejecuta la acción autorizada.</p>
+            </article>
+          </div>
+        </div>
+
+        <figure class="shot shot--browser reveal" style="margin-top: 30px;">
+          <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/assistant-intro.webp" data-lightbox-title="Asistente administrativo" data-lightbox-alt="Pantalla inicial del asistente administrativo con sugerencias y el proveedor de respaldo NVIDIA" data-lightbox-caption="El asistente se presenta dentro del panel, con sugerencias de uso y el proveedor de respaldo configurado.">
+            <span class="shot__frame">
+              <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · asistente</span></span>
+              <picture>
+                <source type="image/webp" srcset="../../img/projects/nacatamales/assistant-intro-900.webp 900w, ../../img/projects/nacatamales/assistant-intro.webp 1600w" sizes="(max-width: 900px) 100vw, 1112px">
+                <img src="../../img/projects/nacatamales/assistant-intro.webp" alt="Pantalla inicial del asistente administrativo con sugerencias y el proveedor de respaldo NVIDIA" width="1600" height="761" loading="lazy" decoding="async">
+              </picture>
+            </span>
+            <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+          </button>
+          <figcaption class="shot__caption"><strong>Punto de partida.</strong> El asistente explica qué puede hacer y mantiene la conversación dentro del panel.</figcaption>
+        </figure>
+
+        <div class="shot-grid shot-grid--2 reveal" style="margin-top: 22px;">
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/assistant-chat.webp" data-lightbox-title="Conversación con el asistente" data-lightbox-alt="Conversación del asistente explicando las secciones del panel que puede gestionar" data-lightbox-caption="El asistente puede consultar y preparar acciones sobre categorías, productos, anuncios, Día a día y galería.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · asistente · conversación</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/assistant-chat-900.webp 900w, ../../img/projects/nacatamales/assistant-chat.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/assistant-chat.webp" alt="Conversación del asistente explicando las secciones del panel que puede gestionar" width="1600" height="774" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Conversación.</strong> El asistente conoce los módulos y explica qué puede hacer con ellos.</figcaption>
+          </figure>
+
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/assistant-confirm.webp" data-lightbox-title="Confirmación de una propuesta" data-lightbox-alt="Tarjeta de confirmación pendiente con el objetivo, el cambio de nombre y la fecha de vencimiento" data-lightbox-caption="La propuesta muestra el objetivo, el cambio (Nacatamales → Nuevos) y el vencimiento antes de confirmar.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · asistente · confirmación</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/assistant-confirm-900.webp 900w, ../../img/projects/nacatamales/assistant-confirm.webp 1600w" sizes="(max-width: 760px) 100vw, 548px">
+                  <img src="../../img/projects/nacatamales/assistant-confirm.webp" alt="Tarjeta de confirmación pendiente con el objetivo, el cambio de nombre y la fecha de vencimiento" width="1600" height="766" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>La pieza clave.</strong> Objetivo, valor anterior → valor nuevo y vencimiento antes de confirmar.</figcaption>
+          </figure>
+        </div>
+
+        <div class="study-split" style="margin-top: 34px;">
+          <div class="study-prose reveal">
+            <h3 class="study-card__title">Qué hace diferente a este asistente.</h3>
+            <p>
+              La función no consiste en “hablar con una IA”. Consiste en darle al panel una forma más
+              natural de consultar datos y preparar cambios sin abrir una puerta trasera a la base de
+              datos. Cada propuesta tiene un objetivo claro y un resumen verificable.
+            </p>
+            <p>
+              El modelo no ejecuta directamente cambios. La confirmación es explícita, la propuesta
+              expira y el servidor vuelve a validar los permisos antes de aplicar la acción autorizada.
+            </p>
+            <p class="study-note study-note--green">
+              <strong>Continuidad del servicio.</strong> El proyecto integra proveedores de IA y
+              contempla mecanismos de recuperación ante fallos del proveedor principal.
+            </p>
+          </div>
+
+          <aside class="guardrail-panel reveal">
+            <h3 class="guardrail-panel__title">Controles que hacen usable la función</h3>
+            <ul class="guardrail-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                <span>Propuestas con expiración y confirmación de un solo uso.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                <span>Resumen del cambio con valores anteriores y nuevos.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                <span>Validación de permisos en el servidor antes de ejecutar.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                <span>El modelo no escribe directamente en la base de datos.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+                <span>Proveedor de respaldo para reducir el impacto de una caída.</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section study-section--alt" id="arquitectura" aria-labelledby="arquitectura-title">
+      <div class="container">
+        <header class="study-head reveal">
+          <p class="study-eyebrow"><span class="study-eyebrow__index">06</span> Arquitectura</p>
+          <h2 class="study-title" id="arquitectura-title">Una API como única autoridad.</h2>
+          <p class="study-lead">
+            El frontend consume una API REST; la API concentra autenticación, permisos, validación y
+            acceso a datos. Los servicios externos se integran desde el servidor.
+          </p>
+        </header>
+
+        <div class="arch reveal">
+          <div class="arch__flow">
+            <article class="arch-step">
+              <span class="arch-step__num">01</span>
+              <div class="arch-step__body">
+                <h3 class="arch-step__name">Cliente</h3>
+                <p class="arch-step__desc">Sitio público y panel administrativo como aplicaciones React.</p>
+              </div>
+              <span class="arch-step__tech">React · Vite<br>React Router</span>
+            </article>
+
+            <article class="arch-step">
+              <span class="arch-step__num">02</span>
+              <div class="arch-step__body">
+                <h3 class="arch-step__name">Borde</h3>
+                <p class="arch-step__desc">Nginx delante de la aplicación, con HTTPS y certificados de Let's Encrypt.</p>
+              </div>
+              <span class="arch-step__tech">Nginx<br>HTTPS</span>
+            </article>
+
+            <article class="arch-step">
+              <span class="arch-step__num">03</span>
+              <div class="arch-step__body">
+                <h3 class="arch-step__name">Aplicación</h3>
+                <p class="arch-step__desc">API REST con autenticación, autorización por roles, validación y propuestas de IA.</p>
+              </div>
+              <span class="arch-step__tech">Node.js · Express<br>REST</span>
+            </article>
+
+            <article class="arch-step">
+              <span class="arch-step__num">04</span>
+              <div class="arch-step__body">
+                <h3 class="arch-step__name">Datos</h3>
+                <p class="arch-step__desc">Persistencia relacional y migraciones versionadas para evolucionar el esquema.</p>
+              </div>
+              <span class="arch-step__tech">MySQL · mysql2<br>Knex</span>
+            </article>
+          </div>
+
+          <aside class="arch__side">
+            <div class="arch-panel">
+              <h3>Servicios externos</h3>
+              <p>Las integraciones se resuelven desde el servidor; el navegador no recibe credenciales de terceros.</p>
+              <ul class="arch-tags">
+                <li>ImageKit</li>
+                <li>YouTube API</li>
+                <li>Google OAuth</li>
+                <li>Gemini</li>
+                <li>NVIDIA</li>
+                <li>Web Push</li>
+              </ul>
+            </div>
+            <div class="arch-panel">
+              <h3>Flujo de una acción</h3>
+              <p>El panel solicita → la API valida sesión y rol → la base de datos responde → la interfaz actualiza el estado.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="study-cards" style="margin-top: 28px;">
+          <article class="study-card reveal">
+            <span class="study-card__index">Decisión 01</span>
+            <h3 class="study-card__title">La API centraliza las reglas.</h3>
+            <p class="study-card__text">
+              Los permisos no dependen de la interfaz. Aunque una pantalla no muestre una acción, la API
+              vuelve a comprobar quién puede ejecutarla.
+            </p>
+          </article>
+          <article class="study-card reveal">
+            <span class="study-card__index">Decisión 02</span>
+            <h3 class="study-card__title">Migraciones con Knex.</h3>
+            <p class="study-card__text">
+              El esquema de la base de datos evoluciona de forma reproducible, en lugar de depender de
+              cambios manuales sobre el servidor.
+            </p>
+          </article>
+          <article class="study-card reveal">
+            <span class="study-card__index">Decisión 03</span>
+            <h3 class="study-card__title">Integraciones del lado servidor.</h3>
+            <p class="study-card__text">
+              ImageKit, YouTube, Google, Gemini y NVIDIA se integran desde el backend para mantener las
+              credenciales fuera del cliente.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section" id="tecnologias" aria-labelledby="tecnologias-title">
+      <div class="container">
+        <header class="study-head reveal">
+          <p class="study-eyebrow"><span class="study-eyebrow__index">07</span> Tecnologías</p>
+          <h2 class="study-title" id="tecnologias-title">Herramientas elegidas por función.</h2>
+          <p class="study-lead">
+            Sin una lista infinita: cada grupo cumple un papel concreto en la plataforma.
+          </p>
+        </header>
+
+        <div class="stack-grid">
+          <article class="stack-card reveal">
+            <span class="stack-card__num">01</span>
+            <h3 class="stack-card__title">Frontend</h3>
+            <p class="stack-card__text">Interfaces del sitio público y del panel administrativo.</p>
+            <ul class="tag-cloud">
+              <li>React</li>
+              <li>JavaScript</li>
+              <li>Vite</li>
+              <li>React Router</li>
+              <li>CSS</li>
+            </ul>
+          </article>
+
+          <article class="stack-card reveal">
+            <span class="stack-card__num">02</span>
+            <h3 class="stack-card__title">Backend</h3>
+            <p class="stack-card__text">Servicio HTTP y lógica de la aplicación.</p>
+            <ul class="tag-cloud">
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>API REST</li>
+            </ul>
+          </article>
+
+          <article class="stack-card reveal">
+            <span class="stack-card__num">03</span>
+            <h3 class="stack-card__title">Datos</h3>
+            <p class="stack-card__text">Persistencia relacional y evolución del esquema.</p>
+            <ul class="tag-cloud">
+              <li>MySQL</li>
+              <li>mysql2</li>
+              <li>Knex</li>
+            </ul>
+          </article>
+
+          <article class="stack-card reveal">
+            <span class="stack-card__num">04</span>
+            <h3 class="stack-card__title">Seguridad</h3>
+            <p class="stack-card__text">Sesiones, permisos y protección de la API.</p>
+            <ul class="tag-cloud">
+              <li>JWT</li>
+              <li>Refresh tokens</li>
+              <li>Cookies HttpOnly</li>
+              <li>bcrypt</li>
+              <li>Helmet</li>
+              <li>Validación</li>
+              <li>Roles</li>
+              <li>Rate limiting</li>
+            </ul>
+          </article>
+
+          <article class="stack-card reveal">
+            <span class="stack-card__num">05</span>
+            <h3 class="stack-card__title">Integraciones</h3>
+            <p class="stack-card__text">Servicios externos conectados desde el backend.</p>
+            <ul class="tag-cloud">
+              <li>ImageKit</li>
+              <li>YouTube API</li>
+              <li>Google OAuth</li>
+              <li>Gemini</li>
+              <li>NVIDIA</li>
+              <li>Web Push</li>
+            </ul>
+          </article>
+
+          <article class="stack-card reveal">
+            <span class="stack-card__num">06</span>
+            <h3 class="stack-card__title">Infraestructura</h3>
+            <p class="stack-card__text">Operación del servicio en un servidor dedicado.</p>
+            <ul class="tag-cloud">
+              <li>VPS Ubuntu</li>
+              <li>Nginx</li>
+              <li>Let's Encrypt</li>
+              <li>systemd</li>
+              <li>MySQL</li>
+              <li>Fail2ban</li>
+              <li>rclone</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section study-section--alt" id="seguridad" aria-labelledby="seguridad-title">
+      <div class="container">
+        <header class="study-head reveal">
+          <p class="study-eyebrow"><span class="study-eyebrow__index">08</span> Seguridad e infraestructura</p>
+          <h2 class="study-title" id="seguridad-title">Proteger el panel también es parte del producto.</h2>
+          <p class="study-lead">
+            Una aplicación administrativa maneja contenido, usuarios y configuraciones del negocio.
+            La seguridad no puede quedar en la interfaz.
+          </p>
+        </header>
+
+        <div class="study-split reveal">
+          <div class="study-prose">
+            <h3 class="study-card__title">Una puerta, varias capas.</h3>
+            <p>
+              El acceso al panel no depende de esconder un botón. La sesión se mantiene con tokens y
+              cookies HttpOnly, las contraseñas se almacenan con hash y cada operación administrativa
+              vuelve a comprobar el rol en el servidor.
+            </p>
+            <p>
+              En una aplicación real, la comodidad del panel y la confianza del negocio dependen de que
+              esas reglas sean consistentes. La seguridad se diseña junto con las funcionalidades, no
+              como una capa añadida al final.
+            </p>
+          </div>
+
+          <figure class="shot shot--browser">
+            <button type="button" class="shot__open" data-lightbox="../../img/projects/nacatamales/admin-login.webp" data-lightbox-title="Acceso al panel" data-lightbox-alt="Pantalla de acceso al panel administrativo con correo y contraseña" data-lightbox-caption="El acceso al panel es la entrada a la operación administrativa del negocio.">
+              <span class="shot__frame">
+                <span class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url">admin · nacatamalesdonaantonia.com</span></span>
+                <picture>
+                  <source type="image/webp" srcset="../../img/projects/nacatamales/admin-login-900.webp 900w, ../../img/projects/nacatamales/admin-login.webp 1600w" sizes="(max-width: 760px) 100vw, 460px">
+                  <img src="../../img/projects/nacatamales/admin-login.webp" alt="Pantalla de acceso al panel administrativo con correo y contraseña" width="1600" height="765" loading="lazy" decoding="async">
+                </picture>
+              </span>
+              <span class="shot__zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/><path d="M11 8v6"/><path d="M8 11h6"/></svg></span>
+            </button>
+            <figcaption class="shot__caption"><strong>Acceso.</strong> Una entrada protegida para el contenido administrativo.</figcaption>
+          </figure>
+        </div>
+
+        <div class="security-grid" style="margin-top: 28px;">
+          <article class="security-card reveal">
+            <span class="security-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v2"/></svg>
+            </span>
+            <h3 class="security-card__title">Sesiones que no exponen el token</h3>
+            <p class="security-card__text">JWT, refresh tokens y cookies HttpOnly; contraseñas almacenadas con bcrypt.</p>
+            <p class="security-card__why"><strong>Por qué importa:</strong> el navegador no necesita leer el token para mantener la sesión y una contraseña filtrada no revela la contraseña original.</p>
+          </article>
+
+          <article class="security-card reveal">
+            <span class="security-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3 class="security-card__title">Permisos verificados en el servidor</h3>
+            <p class="security-card__text">Roles ADMIN y EDITOR con autorización aplicada por el backend.</p>
+            <p class="security-card__why"><strong>Por qué importa:</strong> ocultar un botón no protege una operación; la API debe comprobar el rol en cada solicitud.</p>
+          </article>
+
+          <article class="security-card reveal">
+            <span class="security-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01"/><path d="M7 16.5h.01"/></svg>
+            </span>
+            <h3 class="security-card__title">Entradas y consultas bajo control</h3>
+            <p class="security-card__text">Validación de datos, consultas SQL parametrizadas, Helmet y limitación de solicitudes.</p>
+            <p class="security-card__why"><strong>Por qué importa:</strong> reduce la superficie de inyección, abuso y solicitudes malformadas sin confiar en lo que envía el cliente.</p>
+          </article>
+
+          <article class="security-card reveal">
+            <span class="security-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4"/><path d="M12 17v4"/><path d="M3 12h4"/><path d="M17 12h4"/><circle cx="12" cy="12" r="4"/></svg>
+            </span>
+            <h3 class="security-card__title">IA con confirmación humana</h3>
+            <p class="security-card__text">Propuestas con expiración, confirmación de un solo uso y validación final del servidor.</p>
+            <p class="security-card__why"><strong>Por qué importa:</strong> el asistente puede proponer, pero no ejecutar cambios sin una autorización explícita.</p>
+          </article>
+        </div>
+
+        <div class="infra-panel reveal">
+          <div>
+            <h3 class="infra-panel__title">Infraestructura en producción</h3>
+            <ul class="infra-list">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>VPS Ubuntu dedicado</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Nginx</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>HTTPS con Let's Encrypt</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Servicios administrados con systemd</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>MySQL</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Dominio propio</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span>Fail2ban</span></li>
+            </ul>
+            <p class="study-note study-note--green" style="margin-top: 18px;">
+              <strong>Configurado y probado en el entorno real.</strong> La infraestructura y los respaldos
+              forman parte de la operación del proyecto en producción.
+            </p>
+          </div>
+
+          <aside class="backup-panel">
+            <h4>Respaldos</h4>
+            <ul class="backup-list">
+              <li>
+                <span class="backup-list__when">3 días</span>
+                <span><strong>Respaldo local</strong> en el servidor.</span>
+              </li>
+              <li>
+                <span class="backup-list__when">7 días</span>
+                <span><strong>Respaldo externo</strong> en Google Drive mediante rclone.</span>
+              </li>
+            </ul>
+            <p style="margin-top: 16px; color: var(--text-faint); font-size: 0.78rem; line-height: 1.55;">
+              Una copia fuera del servidor protege el contenido frente a fallos del propio entorno.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section" id="pruebas" aria-labelledby="pruebas-title">
+      <div class="container">
+        <header class="study-head reveal">
+          <p class="study-eyebrow"><span class="study-eyebrow__index">09</span> Pruebas y validación</p>
+          <h2 class="study-title" id="pruebas-title">Evidencia, no una promesa.</h2>
+          <p class="study-lead">
+            La auditoría de código del 2 de diciembre de 2026 registró pruebas automatizadas aprobadas
+            en backend y frontend.
+          </p>
+        </header>
+
+        <div class="metrics">
+          <div class="metric-grid reveal">
+            <article class="metric">
+              <span class="metric__value">909</span>
+              <span class="metric__label">Pruebas backend aprobadas</span>
+              <span class="metric__note">Registradas en la auditoría del 2 de diciembre de 2026.</span>
+            </article>
+            <article class="metric">
+              <span class="metric__value">296</span>
+              <span class="metric__label">Pruebas frontend aprobadas</span>
+              <span class="metric__note">Registradas en la auditoría del 2 de diciembre de 2026.</span>
+            </article>
+          </div>
+
+          <div class="metrics__context reveal">
+            <h3>Qué significan estas cifras.</h3>
+            <p>
+              Una suite amplia permite cambiar el panel, la API y las reglas de autorización con una
+              red de seguridad. No sustituye las pruebas manuales ni demuestra ausencia de errores,
+              pero sí refleja disciplina de validación sobre un sistema en evolución.
+            </p>
+            <p class="study-note study-note--warm" style="margin-top: 16px;">
+              <strong>Nota de alcance:</strong> las cifras corresponden a esa revisión. No representan
+              un porcentaje de cobertura del proyecto.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="study-section study-section--alt" id="resultados" aria-labelledby="resultados-title">
+      <div class="container">
+        <header class="study-head reveal">
+          <p class="study-eyebrow"><span class="study-eyebrow__index">10</span> Resultados y alcance</p>
+          <h2 class="study-title" id="resultados-title">Producto real, límites claros.</h2>
+          <p class="study-lead">
+            El proyecto está publicado y operativo. La misma base sostiene el sitio público, el panel
+            y el asistente.
+          </p>
+        </header>
+
+        <div class="results-grid reveal">
+          <article class="result">
+            <span class="result__value">En producción</span>
+            <p class="result__text">Disponible en nacatamalesdonaantonia.com.</p>
+          </article>
+          <article class="result">
+            <span class="result__value">Una plataforma</span>
+            <p class="result__text">Sitio público, panel y asistente comparten API y base de datos.</p>
+          </article>
+          <article class="result">
+            <span class="result__value">Dos roles</span>
+            <p class="result__text">ADMIN y EDITOR con permisos controlados desde el backend.</p>
+          </article>
+          <article class="result">
+            <span class="result__value">Operación completa</span>
+            <p class="result__text">Infraestructura, HTTPS, servicios y respaldos configurados.</p>
+          </article>
+        </div>
+
+        <div class="study-split" style="margin-top: 30px;">
+          <div class="study-prose reveal">
+            <h3 class="study-card__title">Lo que demuestra este proyecto.</h3>
+            <ul class="study-list">
+              <li>Diseño de producto y construcción de interfaces con React.</li>
+              <li>API REST, autenticación, autorización y validación en el backend.</li>
+              <li>Modelado de datos relacional y migraciones con Knex.</li>
+              <li>Integración de IA con herramientas, propuestas y confirmación humana.</li>
+              <li>Administración de un VPS Linux y operación en producción.</li>
+            </ul>
+          </div>
+
+          <div class="scope-panel reveal">
+            <span class="scope-panel__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.3 3.9 2.7 17a2 2 0 0 0 1.7 3h15.2a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+            </span>
+            <div>
+              <h3>No es una tienda en línea.</h3>
+              <p>
+                No incluye carrito, pagos en línea ni gestión de pedidos. El visitante consulta el menú
+                y contacta al negocio por WhatsApp. La plataforma está diseñada para mostrar y operar
+                el contenido del negocio, no para procesar compras.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <blockquote class="study-quote reveal">
+          «¡Si de un buen nacatamal quieres disfrutar, a nosotros debes visitar!»
+          <cite>Mensaje del sitio público</cite>
+        </blockquote>
+
+        <div class="study-cta reveal" style="margin-top: 34px;">
+          <div>
+            <h2 class="study-cta__title">Conoce la plataforma en producción.</h2>
+            <p class="study-cta__text">
+              El sitio público está abierto. El panel y el asistente son parte de la operación interna
+              del negocio.
+            </p>
+          </div>
+          <div class="study-cta__actions">
+            <a class="btn btn--primary" href="https://nacatamalesdonaantonia.com/" target="_blank" rel="noopener noreferrer">
+              Visitar nacatamalesdonaantonia.com
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://github.com/edgardcuevas/nacatamales-dona-antonia" target="_blank" rel="noopener noreferrer">
+              Ver repositorio
+            </a>
+            <a class="btn btn--ghost" href="../../#proyectos">Volver al portafolio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="../../" aria-label="Edgard Cuevas, volver al inicio del portafolio">
+          <span class="brand__mark" aria-hidden="true">EC</span>
+          <span class="brand__text">
+            <span class="brand__name">Edgard Cuevas</span>
+            <span class="brand__role">Desarrollador de Software</span>
+          </span>
+        </a>
+        <p class="footer__tagline">Software, sistemas y datos.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Navegación del pie de página">
+        <a href="../../#proyectos">Proyectos</a>
+        <a href="../../#tecnologias">Tecnologías</a>
+        <a href="../../#sobre-mi">Sobre mí</a>
+        <a href="../../#contacto">Contacto</a>
+      </nav>
+
+      <div class="footer__meta">
+        <div class="footer__social">
+          <a href="mailto:cuevasedgard45@gmail.com">Email</a>
+          <a href="https://github.com/edgardcuevas" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/edgardcuevas-dev/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+        <p class="footer__copy">© <span data-year>2026</span> Edgard Cuevas</p>
+        <p class="footer__built">HTML · CSS · JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__bar">
+      <h2 class="lightbox__title" id="lightbox-title" data-lightbox-title>Captura ampliada</h2>
+      <button type="button" class="lightbox__close" data-lightbox-close aria-label="Cerrar captura ampliada">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <figure class="lightbox__figure">
+      <img data-lightbox-image alt="">
+      <figcaption data-lightbox-caption></figcaption>
+    </figure>
+  </dialog>
+
+  <script src="../../script.js"></script>
+  <script src="../../case-study.js"></script>
+</body>
+</html>
