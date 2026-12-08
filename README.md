@@ -10,6 +10,7 @@ The site is a static, bilingual (Spanish/English) portfolio built with vanilla H
 - English: `/portfolio/en/` (`en/index.html`)
 - Case study, Spanish: `/portfolio/proyectos/nacatamales-de-dona-antonia/` (`proyectos/nacatamales-de-dona-antonia/index.html`)
 - Case study, English: `/portfolio/en/projects/nacatamales-de-dona-antonia/` (`en/projects/nacatamales-de-dona-antonia/index.html`)
+- 404: `/portfolio/404.html` (bilingual, not indexed)
 
 All pages share `styles.css`, `script.js`, and the assets in `img/`. The case study pages also use `case-study.js` for reading progress and the screenshot lightbox.
 
@@ -43,10 +44,12 @@ Do not open the HTML files directly with `file://` if you want to test the langu
 ├── proyectos/
 │   └── nacatamales-de-dona-antonia/
 │       └── index.html       # Spanish case study
+├── 404.html              # Bilingual not-found page
+├── _config.yml           # GitHub Pages / Jekyll build settings
 ├── styles.css            # Shared styles
 ├── script.js             # Shared behavior
 ├── case-study.js         # Reading progress and lightbox
-├── img/                  # Project covers, case study assets, favicons
+├── img/                  # Project covers, social card, case study assets, favicons
 ├── favicon.ico
 ├── robots.txt
 └── sitemap.xml
@@ -59,3 +62,6 @@ Do not open the HTML files directly with `file://` if you want to test the langu
 - The Nacatamales de Doña Antonia entry links to its bilingual case study, the live site, and the public repository (`github.com/edgardcuevas/nacatamales-dona-antonia`). Both case study routes are included in `sitemap.xml`.
 - The language selector uses relative links so the same deployment works at `/portfolio/` and `/portfolio/en/`.
 - Case study screenshots have optimized WebP variants in `img/projects/nacatamales/`; the original PNGs are kept in `img/projects/nacatamales/originales/`.
+- The home page social card is `img/og-portfolio.jpg` (1200×630 JPEG).
+- `404.html` uses absolute `/portfolio/...` paths because GitHub Pages serves it for arbitrary missing URLs. Update those paths if the site moves to another base path or a custom domain.
+- `_config.yml` excludes `img/projects/nacatamales/originales/` and the README from the published site. This relies on GitHub Pages' Jekyll build; if you deploy through a custom Actions workflow, exclude the folder in that workflow instead.

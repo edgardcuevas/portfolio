@@ -45,6 +45,13 @@
     document.querySelectorAll("[data-lightbox]")
   );
   var lastTrigger = null;
+  var placeholderSrc = dialogImage
+    ? dialogImage.getAttribute("src") || ""
+    : "";
+  var isEnglish = document.documentElement.lang === "en";
+  var defaultDialogTitle = isEnglish
+    ? "Enlarged screenshot"
+    : "Captura ampliada";
 
   function closeDialog() {
     if (dialog.open) dialog.close();
@@ -64,7 +71,7 @@
       }
       if (dialogTitle) {
         dialogTitle.textContent =
-          trigger.getAttribute("data-lightbox-title") || "Captura ampliada";
+          trigger.getAttribute("data-lightbox-title") || defaultDialogTitle;
       }
 
       dialog.showModal();
@@ -81,7 +88,11 @@
 
   dialog.addEventListener("close", function () {
     if (dialogImage) {
-      dialogImage.removeAttribute("src");
+      if (placeholderSrc) {
+        dialogImage.src = placeholderSrc;
+      } else {
+        dialogImage.removeAttribute("src");
+      }
       dialogImage.alt = "";
     }
     if (lastTrigger && typeof lastTrigger.focus === "function") {
