@@ -63,5 +63,5 @@ Do not open the HTML files directly with `file://` if you want to test the langu
 - The language selector uses relative links so the same deployment works at `/portfolio/` and `/portfolio/en/`.
 - Case study screenshots have optimized WebP variants in `img/projects/nacatamales/`; the original PNGs are kept in `img/projects/nacatamales/originales/`.
 - The home page social card is `img/og-portfolio.jpg` (1200×630 JPEG).
-- `404.html` uses absolute `/portfolio/...` paths because GitHub Pages serves it for arbitrary missing URLs. Update those paths if the site moves to another base path or a custom domain.
+- `404.html` loads shared styles from `styles.css` and page-specific styles from `404.css`. It uses absolute `/portfolio/...` paths because GitHub Pages serves it for arbitrary missing URLs; both stylesheets fall back to their root paths for local previews and deployments without the `/portfolio` base path.
 - `_config.yml` excludes `img/projects/nacatamales/originales/` and the README from the published site. This relies on GitHub Pages' Jekyll build; if you deploy through a custom Actions workflow, exclude the folder in that workflow instead.
