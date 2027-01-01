@@ -152,13 +152,19 @@
 
   if (navToggle) {
     navToggle.addEventListener("click", function () {
-      setMenu(!isMenuOpen());
+      var open = !isMenuOpen();
+      setMenu(open, { focusToggle: !open });
     });
   }
 
   navLinks.forEach(function (link) {
     link.addEventListener("click", function () {
       if (mobileQuery.matches && isMenuOpen()) {
+        var target = document.querySelector(link.getAttribute("href"));
+        if (target) {
+          target.setAttribute("tabindex", "-1");
+          target.focus({ preventScroll: true });
+        }
         setMenu(false);
       }
     });
@@ -216,6 +222,7 @@
     revealTargets.forEach(function (element) {
       revealObserver.observe(element);
     });
+    document.documentElement.classList.add("js");
   }
 
   /* ------------------------------------------

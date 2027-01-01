@@ -206,7 +206,9 @@ button {
     transform 0.7s var(--ease);
 }
 
-.js .reveal.is-visible {
+.js .reveal.is-visible,
+.js .reveal:focus-within,
+.js .reveal:target {
   opacity: 1;
   transform: translateY(0);
 }
@@ -588,11 +590,6 @@ button {
   letter-spacing: -0.015em;
 }
 
-.hero__role-sep {
-  margin: 0 0.35em;
-  color: var(--cyan);
-}
-
 .hero__desc {
   max-width: 58ch;
   margin-top: 22px;
@@ -810,7 +807,7 @@ button {
 /* ---------- Projects ---------- */
 .projects {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
 }
 
@@ -837,6 +834,10 @@ button {
 
 .project:focus-within {
   border-color: rgba(79, 224, 214, 0.45);
+}
+
+.project[id] {
+  scroll-margin-top: calc(var(--header-height) + 20px);
 }
 
 .project--featured {
@@ -879,28 +880,6 @@ button {
   inset: 0;
   pointer-events: none;
   background: linear-gradient(180deg, transparent 48%, rgba(11, 15, 20, 0.52));
-}
-
-.project__number {
-  position: absolute;
-  top: 14px;
-  left: 14px;
-  z-index: 1;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 32px;
-  height: 26px;
-  padding: 0 8px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  border-radius: 999px;
-  background: rgba(11, 15, 20, 0.72);
-  color: var(--text);
-  font-size: 0.66rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
 }
 
 .project__body {
@@ -1035,6 +1014,12 @@ button {
   color: var(--cyan-strong);
 }
 
+.project__link--primary {
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .project__link:hover .icon {
   transform: translate(2px, -2px);
 }
@@ -1099,6 +1084,12 @@ button {
   color: var(--text-muted);
   font-size: 0.84rem;
   line-height: 1.55;
+}
+
+.tech-card__desc a {
+  color: var(--cyan);
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .tech-tags {
@@ -1810,18 +1801,6 @@ button {
   .hero__role {
     font-size: 1rem;
     line-height: 1.5;
-  }
-
-  .hero__role > span:not(.hero__role-sep) {
-    display: block;
-  }
-
-  .hero__role > span:last-child {
-    margin-top: 3px;
-  }
-
-  .hero__role-sep {
-    display: none;
   }
 
   .hero__actions {

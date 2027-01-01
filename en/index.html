@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Edgard Cuevas | Software Developer</title>
-  <meta name="description" content="Portfolio of Edgard Cuevas, software developer and Systems Engineering student. Projects in web development, backend, databases, and systems.">
+  <meta name="description" content="Edgard Cuevas, software developer focused on backend. Explore my web projects and the case study of a platform running in production.">
   <meta name="author" content="Edgard Cuevas">
   <meta name="robots" content="index, follow">
   <meta name="color-scheme" content="dark">
@@ -23,26 +23,25 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Edgard Cuevas">
   <meta property="og:title" content="Edgard Cuevas | Software Developer">
-  <meta property="og:description" content="Software developer and Systems Engineering student. Projects in web development, backend, databases, and systems.">
+  <meta property="og:description" content="Edgard Cuevas, software developer focused on backend. Explore my web projects and the case study of a platform running in production.">
   <meta property="og:url" content="https://edgardcuevas.github.io/portfolio/en/">
   <meta property="og:image" content="https://edgardcuevas.github.io/portfolio/img/og-portfolio.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="ServerHub project cover, a VPS server management platform">
+  <meta property="og:image:alt" content="Edgard Cuevas portfolio cover with a screenshot of Nacatamales de Doña Antonia">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="es_ES">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Edgard Cuevas | Software Developer">
-  <meta name="twitter:description" content="Software developer and Systems Engineering student. Projects in web development, backend, databases, and systems.">
+  <meta name="twitter:description" content="Edgard Cuevas, software developer focused on backend. Explore my web projects and the case study of a platform running in production.">
   <meta name="twitter:image" content="https://edgardcuevas.github.io/portfolio/img/og-portfolio.jpg">
-  <meta name="twitter:image:alt" content="ServerHub project cover, a VPS server management platform">
+  <meta name="twitter:image:alt" content="Edgard Cuevas portfolio cover with a screenshot of Nacatamales de Doña Antonia">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
-  <script>document.documentElement.classList.add("js");</script>
 
   <noscript>
     <style>
@@ -116,8 +115,8 @@
         </nav>
 
         <div class="lang-switch" role="group" aria-label="Language selector">
-          <a class="lang-switch__link" href="../" lang="es" hreflang="es">ES</a>
-          <a class="lang-switch__link is-active" href="./" lang="en" hreflang="en" aria-current="page">EN</a>
+          <a class="lang-switch__link" href="../index.html" lang="es" hreflang="es">ES</a>
+          <a class="lang-switch__link is-active" href="./index.html" lang="en" hreflang="en" aria-current="page">EN</a>
         </div>
       </div>
     </div>
@@ -130,18 +129,16 @@
         <div class="hero__content">
           <p class="eyebrow hero__eyebrow">
             <span class="eyebrow__dot" aria-hidden="true"></span>
-            Software Developer · Systems Engineering Student
+            Systems Engineering student
           </p>
           <h1 class="hero__title" id="hero-title">Edgard <span class="text-gradient">Cuevas</span></h1>
-          <p class="hero__role"><span>Software Developer</span> <span class="hero__role-sep">|</span> <span>Systems Engineering Student</span></p>
+          <p class="hero__role">Software developer focused on backend</p>
           <p class="hero__desc">
-            I build web applications and backend systems, with an interest in systems design,
-            databases, and technology integration. I learn by understanding the whole system,
-            from the idea to an application someone can use.
+            I build web applications, from the interface to the API and database. My projects cover content management, financial operations, and server monitoring.
           </p>
           <div class="hero__actions">
-            <a class="btn btn--primary" href="#proyectos">
-              Explore projects
+            <a class="btn btn--primary" href="#nacatamales">
+              View featured project
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
             </a>
             <a class="btn btn--ghost" href="#contacto">Contact</a>
@@ -241,61 +238,24 @@
         <header class="section-head reveal">
           <p class="eyebrow"><span class="eyebrow__index">01</span> Projects</p>
           <h2 class="section-title" id="proyectos-title">Selected projects</h2>
-          <p class="section-lead">Four projects that reflect how I learn: building solutions to real problems.</p>
         </header>
 
         <div class="projects">
-          <article class="project project--featured reveal">
+          <article class="project project--featured reveal" id="nacatamales" tabindex="-1" aria-labelledby="nacatamales-title">
             <div class="project__media">
               <picture>
-                <source type="image/webp" srcset="../img/ServerHub-688.webp 688w, ../img/ServerHub-1100.webp 1100w, ../img/ServerHub-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 560px">
-                <img class="project__image" src="../img/ServerHub.png" alt="ServerHub cover with administration and monitoring panels for VPS servers" width="1376" height="768" loading="lazy" decoding="async">
-              </picture>
-              <span class="project__number">01</span>
-            </div>
-            <div class="project__body">
-              <div class="project__meta">
-                <span class="project__count">01 / 04</span>
-                <span class="status status--progress">In development</span>
-              </div>
-              <h3 class="project__title">ServerHub</h3>
-              <p class="project__desc">
-                Web platform to manage and monitor VPS servers remotely through agents
-                installed on each server.
-              </p>
-              <ul class="project__stack" aria-label="ServerHub technologies">
-                <li>React</li>
-                <li>Node.js</li>
-                <li>Express</li>
-                <li>PostgreSQL</li>
-                <li>Linux</li>
-              </ul>
-              <div class="project__links">
-                <a class="project__link" href="https://github.com/edgardcuevas/ServerHub" target="_blank" rel="noopener noreferrer">
-                  View repository
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project project--featured reveal">
-            <div class="project__media">
-              <picture>
-                <source type="image/webp" srcset="../img/projects/nacatamales/home-hero-900.webp 900w, ../img/projects/nacatamales/home-hero.webp 1600w" sizes="(max-width: 900px) 100vw, 560px">
+                <source type="image/webp" srcset="../img/projects/nacatamales/home-hero-900.webp 900w, ../img/projects/nacatamales/home-hero.webp 1600w" sizes="(max-width: 900px) 100vw, 590px">
                 <img class="project__image" src="../img/projects/nacatamales/home-hero.webp" alt="Nacatamales de Doña Antonia public site cover with the featured menu and WhatsApp shortcuts" width="1600" height="775" loading="lazy" decoding="async">
               </picture>
-              <span class="project__number">02</span>
             </div>
             <div class="project__body">
               <div class="project__meta">
-                <span class="project__count">02 / 04</span>
+                <span class="project__count">Featured project</span>
                 <span class="status status--done">In production</span>
               </div>
-              <h3 class="project__title">Nacatamales de Doña Antonia</h3>
+              <h3 class="project__title" id="nacatamales-title">Nacatamales de Doña Antonia</h3>
               <p class="project__desc">
-                Web platform for a real food business: public site, admin panel, AI assistant,
-                REST API, and a production deployment.
+                I built and deployed a platform that lets a Nicaraguan food business update its menu and announcements from an admin panel.
               </p>
               <ul class="project__stack" aria-label="Nacatamales de Doña Antonia technologies">
                 <li>React</li>
@@ -305,7 +265,7 @@
                 <li>Nginx</li>
               </ul>
               <div class="project__links">
-                <a class="project__link" href="projects/nacatamales-de-dona-antonia/">
+                <a class="project__link project__link--primary" href="projects/nacatamales-de-dona-antonia/index.html">
                   View case study
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
                 </a>
@@ -321,24 +281,20 @@
             </div>
           </article>
 
-          <article class="project reveal">
+          <article class="project reveal" id="activate" tabindex="-1" aria-labelledby="activate-title">
             <div class="project__media">
               <picture>
-                <source type="image/webp" srcset="../img/ACTIVATE-688.webp 688w, ../img/ACTIVATE-1100.webp 1100w, ../img/ACTIVATE-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 560px">
+                <source type="image/webp" srcset="../img/ACTIVATE-688.webp 688w, ../img/ACTIVATE-1100.webp 1100w, ../img/ACTIVATE-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 370px">
                 <img class="project__image" src="../img/ACTIVATE.png" alt="ACTIVATE cover with windows from the financial management system" width="1376" height="768" loading="lazy" decoding="async">
               </picture>
-              <span class="project__number">03</span>
             </div>
             <div class="project__body">
               <div class="project__meta">
-                <span class="project__count">03 / 04</span>
                 <span class="status status--done">Developed</span>
               </div>
-              <h3 class="project__title">ACTIVATE</h3>
+              <h3 class="project__title" id="activate-title">ACTIVATE</h3>
               <p class="project__desc">
-                Financial management system that started as a CRUD and evolved to include client
-                management, loans, installments, payments, access control, auditing, and automated
-                processes.
+                I expanded a basic CRUD app into a financial management system for clients, loans, installments, and payments, with access controls and an audit trail.
               </p>
               <ul class="project__stack" aria-label="ACTIVATE technologies">
                 <li>HTML</li>
@@ -361,23 +317,20 @@
             </div>
           </article>
 
-          <article class="project reveal">
+          <article class="project reveal" id="el-buen-sabor" tabindex="-1" aria-labelledby="el-buen-sabor-title">
             <div class="project__media">
               <picture>
-                <source type="image/webp" srcset="../img/El-Buen-Sabor-688.webp 688w, ../img/El-Buen-Sabor-1100.webp 1100w, ../img/El-Buen-Sabor-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 560px">
+                <source type="image/webp" srcset="../img/El-Buen-Sabor-688.webp 688w, ../img/El-Buen-Sabor-1100.webp 1100w, ../img/El-Buen-Sabor-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 370px">
                 <img class="project__image" src="../img/El-Buen-Sabor.png" alt="El Buen Sabor cover with the coffee shop homepage and menu" width="1376" height="768" loading="lazy" decoding="async">
               </picture>
-              <span class="project__number">04</span>
             </div>
             <div class="project__body">
               <div class="project__meta">
-                <span class="project__count">04 / 04</span>
                 <span class="status status--finished">Completed</span>
               </div>
-              <h3 class="project__title">El Buen Sabor</h3>
+              <h3 class="project__title" id="el-buen-sabor-title">El Buen Sabor</h3>
               <p class="project__desc">
-                Website for a fictional coffee shop, built as a frontend practice project:
-                responsive design, adaptive navigation, and a hamburger menu built with JavaScript.
+                I built a responsive website for a fictional coffee shop, with a menu and navigation that adapts to smaller screens.
               </p>
               <ul class="project__stack" aria-label="El Buen Sabor technologies">
                 <li>HTML</li>
@@ -386,6 +339,38 @@
               </ul>
               <div class="project__links">
                 <a class="project__link" href="https://github.com/edgardcuevas/caf-ficticio" target="_blank" rel="noopener noreferrer">
+                  View repository
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__media">
+              <picture>
+                <source type="image/webp" srcset="../img/ServerHub-688.webp 688w, ../img/ServerHub-1100.webp 1100w, ../img/ServerHub-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 370px">
+                <img class="project__image" src="../img/ServerHub.png" alt="ServerHub cover with administration and monitoring panels for VPS servers" width="1376" height="768" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="project__body">
+              <div class="project__meta">
+                <span class="status status--progress">In development</span>
+              </div>
+              <h3 class="project__title">ServerHub</h3>
+              <p class="project__desc">
+                Web platform to manage and monitor VPS servers remotely through agents
+                installed on each server.
+              </p>
+              <ul class="project__stack" aria-label="ServerHub technologies">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>PostgreSQL</li>
+                <li>Linux</li>
+              </ul>
+              <div class="project__links">
+                <a class="project__link" href="https://github.com/edgardcuevas/ServerHub" target="_blank" rel="noopener noreferrer">
                   View repository
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
@@ -410,7 +395,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/><path d="m13 5-2 14"/></svg>
             </span>
             <h3 class="tech-card__title">Web development</h3>
-            <p class="tech-card__desc">Client-side interfaces and logic.</p>
+            <p class="tech-card__desc">I built the responsive navigation for <a href="#el-buen-sabor">El Buen Sabor</a> with HTML, CSS, and JavaScript.</p>
             <ul class="tech-tags">
               <li>HTML5</li>
               <li>CSS3</li>
@@ -424,7 +409,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01"/><path d="M7 16.5h.01"/></svg>
             </span>
             <h3 class="tech-card__title">Backend &amp; APIs</h3>
-            <p class="tech-card__desc">Services, routes, and server-side logic.</p>
+            <p class="tech-card__desc">I used Node.js and Express in <a href="#activate">ACTIVATE</a> to manage loans, installments, and payments.</p>
             <ul class="tech-tags">
               <li>Node.js</li>
               <li>Express.js</li>
@@ -437,7 +422,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></svg>
             </span>
             <h3 class="tech-card__title">Data</h3>
-            <p class="tech-card__desc">Modeling, queries, and persistence.</p>
+            <p class="tech-card__desc">I use relational databases to model entities such as clients, loans, and installments and the relationships between them.</p>
             <ul class="tech-tags">
               <li>MySQL</li>
               <li>PostgreSQL</li>
@@ -449,7 +434,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3"/><path d="M13 15h4"/></svg>
             </span>
             <h3 class="tech-card__title">Tools &amp; systems</h3>
-            <p class="tech-card__desc">Version control and the Linux environment.</p>
+            <p class="tech-card__desc">I deployed Nacatamales to a VPS with Linux and Nginx. <a href="projects/nacatamales-de-dona-antonia/index.html#seguridad">See the infrastructure</a>.</p>
             <ul class="tech-tags">
               <li>Git</li>
               <li>GitHub</li>

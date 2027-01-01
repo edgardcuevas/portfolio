@@ -29,7 +29,7 @@ Then open:
 - Case study, Spanish: <http://localhost:8000/proyectos/nacatamales-de-dona-antonia/>
 - Case study, English: <http://localhost:8000/en/projects/nacatamales-de-dona-antonia/>
 
-Do not open the HTML files directly with `file://` if you want to test the language routes exactly as they work on GitHub Pages.
+You can also open `index.html` directly to preview the portfolio and switch languages. Use the server to test the directory URLs used on GitHub Pages.
 
 ## Structure
 
@@ -58,10 +58,11 @@ Do not open the HTML files directly with `file://` if you want to test the langu
 ## Notes
 
 - No build step and no runtime dependencies.
-- The home page project grid lists four projects: ServerHub, Nacatamales de Doña Antonia, ACTIVATE, and El Buen Sabor. The two featured entries (ServerHub and Nacatamales) span the full grid width.
+- Nacatamales de Doña Antonia is the featured project. ACTIVATE, El Buen Sabor, and ServerHub follow it. ServerHub is listed as in development.
 - The Nacatamales de Doña Antonia entry links to its bilingual case study, the live site, and the public repository (`github.com/edgardcuevas/nacatamales-dona-antonia`). Both case study routes are included in `sitemap.xml`.
-- The language selector uses relative links so the same deployment works at `/portfolio/` and `/portfolio/en/`.
+- The language selector links directly to each relative `index.html` so it works from a local file and on GitHub Pages.
 - Case study screenshots have optimized WebP variants in `img/projects/nacatamales/`; the original PNGs are kept in `img/projects/nacatamales/originales/`.
 - The home page social card is `img/og-portfolio.jpg` (1200×630 JPEG).
+- GitHub Actions checks internal pages, fragments, image variants, and social assets. Run `python .github/check_links.py` locally to run the same check.
 - `404.html` loads shared styles from `styles.css` and page-specific styles from `404.css`. It uses absolute `/portfolio/...` paths because GitHub Pages serves it for arbitrary missing URLs; both stylesheets fall back to their root paths for local previews and deployments without the `/portfolio` base path.
 - `_config.yml` excludes `img/projects/nacatamales/originales/` and the README from the published site. This relies on GitHub Pages' Jekyll build; if you deploy through a custom Actions workflow, exclude the folder in that workflow instead.

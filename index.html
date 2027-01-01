@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Edgard Cuevas | Desarrollador de Software</title>
-  <meta name="description" content="Portafolio de Edgard Cuevas, desarrollador de software y estudiante de Ingeniería en Sistemas. Proyectos de desarrollo web, backend, bases de datos y sistemas.">
+  <meta name="description" content="Edgard Cuevas, desarrollador de software con enfoque en backend. Conoce mis proyectos web y el caso de estudio de una plataforma en producción.">
   <meta name="author" content="Edgard Cuevas">
   <meta name="robots" content="index, follow">
   <meta name="color-scheme" content="dark">
@@ -23,26 +23,25 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Edgard Cuevas">
   <meta property="og:title" content="Edgard Cuevas | Desarrollador de Software">
-  <meta property="og:description" content="Desarrollador de software y estudiante de Ingeniería en Sistemas. Proyectos de desarrollo web, backend, bases de datos y sistemas.">
+  <meta property="og:description" content="Edgard Cuevas, desarrollador de software con enfoque en backend. Conoce mis proyectos web y el caso de estudio de una plataforma en producción.">
   <meta property="og:url" content="https://edgardcuevas.github.io/portfolio/">
   <meta property="og:image" content="https://edgardcuevas.github.io/portfolio/img/og-portfolio.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Portada del proyecto ServerHub, plataforma de administración de servidores VPS">
+  <meta property="og:image:alt" content="Portada del portafolio de Edgard Cuevas con una captura de Nacatamales de Doña Antonia">
   <meta property="og:locale" content="es_ES">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Edgard Cuevas | Desarrollador de Software">
-  <meta name="twitter:description" content="Desarrollador de software y estudiante de Ingeniería en Sistemas. Proyectos de desarrollo web, backend, bases de datos y sistemas.">
+  <meta name="twitter:description" content="Edgard Cuevas, desarrollador de software con enfoque en backend. Conoce mis proyectos web y el caso de estudio de una plataforma en producción.">
   <meta name="twitter:image" content="https://edgardcuevas.github.io/portfolio/img/og-portfolio.jpg">
-  <meta name="twitter:image:alt" content="Portada del proyecto ServerHub, plataforma de administración de servidores VPS">
+  <meta name="twitter:image:alt" content="Portada del portafolio de Edgard Cuevas con una captura de Nacatamales de Doña Antonia">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add("js");</script>
 
   <noscript>
     <style>
@@ -116,8 +115,8 @@
         </nav>
 
         <div class="lang-switch" role="group" aria-label="Selector de idioma">
-          <a class="lang-switch__link is-active" href="./" lang="es" hreflang="es" aria-current="page">ES</a>
-          <a class="lang-switch__link" href="en/" lang="en" hreflang="en">EN</a>
+          <a class="lang-switch__link is-active" href="./index.html" lang="es" hreflang="es" aria-current="page">ES</a>
+          <a class="lang-switch__link" href="en/index.html" lang="en" hreflang="en">EN</a>
         </div>
       </div>
     </div>
@@ -130,18 +129,16 @@
         <div class="hero__content">
           <p class="eyebrow hero__eyebrow">
             <span class="eyebrow__dot" aria-hidden="true"></span>
-            Desarrollador de Software · Estudiante de Ingeniería en Sistemas
+            Estudiante de Ingeniería en Sistemas
           </p>
           <h1 class="hero__title" id="hero-title">Edgard <span class="text-gradient">Cuevas</span></h1>
-          <p class="hero__role"><span>Desarrollador de Software</span> <span class="hero__role-sep">|</span> <span>Estudiante de Ingeniería en Sistemas</span></p>
+          <p class="hero__role">Desarrollador de software con enfoque en backend</p>
           <p class="hero__desc">
-            Construyo aplicaciones web y sistemas backend, con interés en el diseño de sistemas,
-            las bases de datos y la integración de tecnologías. Aprendo entendiendo el sistema
-            completo, desde la idea hasta una aplicación que alguien puede usar.
+            Construyo aplicaciones web, desde la interfaz hasta la API y la base de datos. Mis proyectos abarcan gestión de contenido, operaciones financieras y monitoreo de servidores.
           </p>
           <div class="hero__actions">
-            <a class="btn btn--primary" href="#proyectos">
-              Explorar proyectos
+            <a class="btn btn--primary" href="#nacatamales">
+              Ver proyecto destacado
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
             </a>
             <a class="btn btn--ghost" href="#contacto">Contacto</a>
@@ -241,61 +238,24 @@
         <header class="section-head reveal">
           <p class="eyebrow"><span class="eyebrow__index">01</span> Proyectos</p>
           <h2 class="section-title" id="proyectos-title">Proyectos seleccionados</h2>
-          <p class="section-lead">Cuatro proyectos que reflejan cómo aprendo: construyendo soluciones para problemas reales.</p>
         </header>
 
         <div class="projects">
-          <article class="project project--featured reveal">
+          <article class="project project--featured reveal" id="nacatamales" tabindex="-1" aria-labelledby="nacatamales-title">
             <div class="project__media">
               <picture>
-                <source type="image/webp" srcset="img/ServerHub-688.webp 688w, img/ServerHub-1100.webp 1100w, img/ServerHub-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 560px">
-                <img class="project__image" src="img/ServerHub.png" alt="Portada de ServerHub con paneles de administración y monitorización de servidores VPS" width="1376" height="768" loading="lazy" decoding="async">
-              </picture>
-              <span class="project__number">01</span>
-            </div>
-            <div class="project__body">
-              <div class="project__meta">
-                <span class="project__count">01 / 04</span>
-                <span class="status status--progress">En desarrollo</span>
-              </div>
-              <h3 class="project__title">ServerHub</h3>
-              <p class="project__desc">
-                Plataforma web para administrar y monitorizar servidores VPS de forma remota
-                mediante agentes instalados en cada servidor.
-              </p>
-              <ul class="project__stack" aria-label="Tecnologías de ServerHub">
-                <li>React</li>
-                <li>Node.js</li>
-                <li>Express</li>
-                <li>PostgreSQL</li>
-                <li>Linux</li>
-              </ul>
-              <div class="project__links">
-                <a class="project__link" href="https://github.com/edgardcuevas/ServerHub" target="_blank" rel="noopener noreferrer">
-                  Ver repositorio
-                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project project--featured reveal">
-            <div class="project__media">
-              <picture>
-                <source type="image/webp" srcset="img/projects/nacatamales/home-hero-900.webp 900w, img/projects/nacatamales/home-hero.webp 1600w" sizes="(max-width: 900px) 100vw, 560px">
+                <source type="image/webp" srcset="img/projects/nacatamales/home-hero-900.webp 900w, img/projects/nacatamales/home-hero.webp 1600w" sizes="(max-width: 900px) 100vw, 590px">
                 <img class="project__image" src="img/projects/nacatamales/home-hero.webp" alt="Portada del sitio público de Nacatamales de Doña Antonia con el menú destacado y los accesos a WhatsApp" width="1600" height="775" loading="lazy" decoding="async">
               </picture>
-              <span class="project__number">02</span>
             </div>
             <div class="project__body">
               <div class="project__meta">
-                <span class="project__count">02 / 04</span>
+                <span class="project__count">Proyecto destacado</span>
                 <span class="status status--done">En producción</span>
               </div>
-              <h3 class="project__title">Nacatamales de Doña Antonia</h3>
+              <h3 class="project__title" id="nacatamales-title">Nacatamales de Doña Antonia</h3>
               <p class="project__desc">
-                Plataforma web para un negocio gastronómico real: sitio público, panel administrativo,
-                asistente con IA, API REST y despliegue en producción.
+                Construí y puse en producción una plataforma para que un negocio gastronómico nicaragüense actualice su menú y sus anuncios desde un panel administrativo.
               </p>
               <ul class="project__stack" aria-label="Tecnologías de Nacatamales de Doña Antonia">
                 <li>React</li>
@@ -305,7 +265,7 @@
                 <li>Nginx</li>
               </ul>
               <div class="project__links">
-                <a class="project__link" href="proyectos/nacatamales-de-dona-antonia/">
+                <a class="project__link project__link--primary" href="proyectos/nacatamales-de-dona-antonia/index.html">
                   Ver caso de estudio
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
                 </a>
@@ -321,24 +281,20 @@
             </div>
           </article>
 
-          <article class="project reveal">
+          <article class="project reveal" id="activate" tabindex="-1" aria-labelledby="activate-title">
             <div class="project__media">
               <picture>
-                <source type="image/webp" srcset="img/ACTIVATE-688.webp 688w, img/ACTIVATE-1100.webp 1100w, img/ACTIVATE-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 560px">
+                <source type="image/webp" srcset="img/ACTIVATE-688.webp 688w, img/ACTIVATE-1100.webp 1100w, img/ACTIVATE-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 370px">
                 <img class="project__image" src="img/ACTIVATE.png" alt="Portada de ACTIVATE con ventanas del sistema de gestión financiera" width="1376" height="768" loading="lazy" decoding="async">
               </picture>
-              <span class="project__number">03</span>
             </div>
             <div class="project__body">
               <div class="project__meta">
-                <span class="project__count">03 / 04</span>
                 <span class="status status--done">Desarrollado</span>
               </div>
-              <h3 class="project__title">ACTIVATE</h3>
+              <h3 class="project__title" id="activate-title">ACTIVATE</h3>
               <p class="project__desc">
-                Sistema de gestión financiera desarrollado inicialmente como un CRUD y evolucionado
-                hasta incorporar gestión de clientes, préstamos, cuotas, pagos, control de acceso,
-                auditoría y procesos automatizados.
+                Amplié un CRUD básico hasta convertirlo en un sistema de gestión de clientes, préstamos, cuotas y pagos, con control de acceso y registro de auditoría.
               </p>
               <ul class="project__stack" aria-label="Tecnologías de ACTIVATE">
                 <li>HTML</li>
@@ -361,23 +317,20 @@
             </div>
           </article>
 
-          <article class="project reveal">
+          <article class="project reveal" id="el-buen-sabor" tabindex="-1" aria-labelledby="el-buen-sabor-title">
             <div class="project__media">
               <picture>
-                <source type="image/webp" srcset="img/El-Buen-Sabor-688.webp 688w, img/El-Buen-Sabor-1100.webp 1100w, img/El-Buen-Sabor-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 560px">
+                <source type="image/webp" srcset="img/El-Buen-Sabor-688.webp 688w, img/El-Buen-Sabor-1100.webp 1100w, img/El-Buen-Sabor-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 370px">
                 <img class="project__image" src="img/El-Buen-Sabor.png" alt="Portada de El Buen Sabor con la página principal y el menú de la cafetería" width="1376" height="768" loading="lazy" decoding="async">
               </picture>
-              <span class="project__number">04</span>
             </div>
             <div class="project__body">
               <div class="project__meta">
-                <span class="project__count">04 / 04</span>
                 <span class="status status--finished">Finalizado</span>
               </div>
-              <h3 class="project__title">El Buen Sabor</h3>
+              <h3 class="project__title" id="el-buen-sabor-title">El Buen Sabor</h3>
               <p class="project__desc">
-                Sitio web para una cafetería ficticia, desarrollado como práctica de frontend:
-                diseño responsive, navegación adaptable y menú tipo hamburguesa construido con JavaScript.
+                Construí un sitio web adaptable para una cafetería ficticia, con un menú y una navegación que se ajusta a pantallas pequeñas.
               </p>
               <ul class="project__stack" aria-label="Tecnologías de El Buen Sabor">
                 <li>HTML</li>
@@ -386,6 +339,38 @@
               </ul>
               <div class="project__links">
                 <a class="project__link" href="https://github.com/edgardcuevas/caf-ficticio" target="_blank" rel="noopener noreferrer">
+                  Ver repositorio
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project reveal">
+            <div class="project__media">
+              <picture>
+                <source type="image/webp" srcset="img/ServerHub-688.webp 688w, img/ServerHub-1100.webp 1100w, img/ServerHub-1376.webp 1376w" sizes="(max-width: 900px) 100vw, 370px">
+                <img class="project__image" src="img/ServerHub.png" alt="Portada de ServerHub con paneles de administración y monitorización de servidores VPS" width="1376" height="768" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="project__body">
+              <div class="project__meta">
+                <span class="status status--progress">En desarrollo</span>
+              </div>
+              <h3 class="project__title">ServerHub</h3>
+              <p class="project__desc">
+                Plataforma web para administrar y monitorizar servidores VPS de forma remota
+                mediante agentes instalados en cada servidor.
+              </p>
+              <ul class="project__stack" aria-label="Tecnologías de ServerHub">
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>PostgreSQL</li>
+                <li>Linux</li>
+              </ul>
+              <div class="project__links">
+                <a class="project__link" href="https://github.com/edgardcuevas/ServerHub" target="_blank" rel="noopener noreferrer">
                   Ver repositorio
                   <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
                 </a>
@@ -410,7 +395,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m8 9-3 3 3 3"/><path d="m16 9 3 3-3 3"/><path d="m13 5-2 14"/></svg>
             </span>
             <h3 class="tech-card__title">Desarrollo web</h3>
-            <p class="tech-card__desc">Interfaces y lógica del lado del cliente.</p>
+            <p class="tech-card__desc">Usé HTML, CSS y JavaScript para crear la navegación adaptable de <a href="#el-buen-sabor">El Buen Sabor</a>.</p>
             <ul class="tech-tags">
               <li>HTML5</li>
               <li>CSS3</li>
@@ -424,7 +409,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01"/><path d="M7 16.5h.01"/></svg>
             </span>
             <h3 class="tech-card__title">Backend y APIs</h3>
-            <p class="tech-card__desc">Servicios, rutas y lógica del servidor.</p>
+            <p class="tech-card__desc">Usé Node.js y Express en <a href="#activate">ACTIVATE</a> para gestionar préstamos, cuotas y pagos.</p>
             <ul class="tech-tags">
               <li>Node.js</li>
               <li>Express.js</li>
@@ -437,7 +422,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></svg>
             </span>
             <h3 class="tech-card__title">Datos</h3>
-            <p class="tech-card__desc">Modelado, consultas y persistencia.</p>
+            <p class="tech-card__desc">Trabajo con bases de datos relacionales para modelar entidades y sus relaciones, como clientes, préstamos y cuotas.</p>
             <ul class="tech-tags">
               <li>MySQL</li>
               <li>PostgreSQL</li>
@@ -449,7 +434,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3"/><path d="M13 15h4"/></svg>
             </span>
             <h3 class="tech-card__title">Herramientas y sistemas</h3>
-            <p class="tech-card__desc">Control de versiones y entorno Linux.</p>
+            <p class="tech-card__desc">Desplegué Nacatamales en un VPS con Linux y Nginx. <a href="proyectos/nacatamales-de-dona-antonia/index.html#seguridad">Ver infraestructura</a>.</p>
             <ul class="tech-tags">
               <li>Git</li>
               <li>GitHub</li>
